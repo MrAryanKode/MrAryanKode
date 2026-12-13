@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://github.com/MrAryanKode?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-39FF88?style=for-the-badge&logo=github&logoColor=07110B&labelColor=101813" alt="Explore projects"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/CONNECT-101813?style=for-the-badge&logo=linkedin&logoColor=39FF88&labelColor=101813" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/aryan-gupta-b17334429/"><img src="https://img.shields.io/badge/CONNECT-101813?style=for-the-badge&logo=linkedin&logoColor=39FF88&labelColor=101813" alt="LinkedIn"/></a>
 
 <br/><br/>
 
